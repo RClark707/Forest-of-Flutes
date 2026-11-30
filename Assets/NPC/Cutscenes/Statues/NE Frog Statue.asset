@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: NE Frog Statue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Frog Statue
+  npcPortrait: {fileID: 21300000, guid: a1b9f6835fe9c1c44b22d6cdf0ddc21e, type: 3}
+  dialogueLines:
+  - (This frog-like statue is covered in moss and tiny mushrooms. It almost looks
+    like the stone eyes are rolling in their sockets, watching you.)
+  - "(The statue\u2019s stone eyes shimmer over with a pale blue light. Its guttural,
+    grinding voice rises from somewhere within like a boulder sliding down a cramped
+    tunnel.)"
+  - I am watching you, yes, little satyr. I have not seen your kind in these woods
+    for a long time.
+  - "If you have come here in search of this forest\u2019s flutes, you are in luck."
+  - I know the secrets of the wood, and I know where to find the best bark for your
+    buck.
+  - "But first, you must answer a riddle for me, to prove you are worthy of Nature\u2019s
+    bounty."
+  - "The riddle is this: \u2018No legs have I to dance, no lungs have I to breathe,
+    no life have I to live or die, and yet I do all three. What am I?\u2019"
+  - Correct. You understand the ways of Nature.
+  - Here, take this. Bring it to the stone circle and ask the spirits for aid.
+  - Incorrect. Think on it for a while and return when you are ready.
+  - "(Beneath the moss, thin veins of quartz snake up the side of the frog\u2019s
+    head and words have been painted around its torso.)"
+  - "(The words are weathered, but legible: \u2018Emnatu, Guardian of the Forest.\u2019)"
+  - "(The statue\u2019s stone eyes shimmer over with a pale blue light. Its guttural,
+    grinding voice rises from somewhere within like a boulder sliding down a cramped
+    tunnel.)"
+  - 'I am they: Emnatu, Guardian of the Forest, Keeper of the Sacred Seeds, and Planter
+    of the Many Beds. '
+  - You know my true name, yet you are not of those who carved me. Inquisitive and
+    resourceful, two good traits to have.
+  - Should you seek the hidden flutes of this wood, I can give you a token of passage
+    to aid in your journey. However, it comes at the price of a riddle.
+  - "Fare you well then. Don\u2019t stay too long in the dark."
+  autoProgressLines: 0000000000000000000000000000000000
+  endDialogueLines: 0000000000000000010100000000000001
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - Are you watching me?
+    - Wipe away the moss
+    nextDialogueIndices: 020000000a000000
+    givesQuest: 0000
+  - dialogueIndex: 6
+    choices:
+    - 'Steam '
+    - 'Shell '
+    - 'Leaf  '
+    - 'Flame '
+    - 'Wind  '
+    - 'Light '
+    nextDialogueIndices: 090000000900000009000000070000000900000009000000
+    givesQuest: 000000000000
+  - dialogueIndex: 11
+    choices:
+    - Uh, Emnatu?
+    - Study the statue
+    nextDialogueIndices: 0c00000000000000
+    givesQuest: 0000
+  - dialogueIndex: 15
+    choices:
+    - Riddle me up
+    - 'No thanks '
+    nextDialogueIndices: 0600000010000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}
+  rewardLines:
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 7
+    amount: 1
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0

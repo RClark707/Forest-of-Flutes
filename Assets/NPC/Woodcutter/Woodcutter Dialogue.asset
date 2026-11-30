@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: Woodcutter Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Woodcutter
+  npcPortrait: {fileID: 21300000, guid: 4334acd69ce194c4bba35faa603c6e86, type: 3}
+  dialogueLines:
+  - Oh, um, hi. Why are you in my tent?
+  - (You break eye contact.)
+  - "Yeah I probably should\u2019ve guessed that\u2026 Um, there\u2019s lots of flutes
+    out in the forest. "
+  - But, oh, you probably know that. And you probably know that the flutes can also
+    be made from sticks and stuff.
+  - "Um\u2026 Sure?"
+  - "If you could bring me some sticks to work with, I\u2019ll make you a couple
+    flutes."
+  - "I usually chop the trees down, but, uh, I guess you wouldn\u2019t appreciate
+    that."
+  - "Maybe try poking around between the trees? You\u2019ll find all sorts of stuff."
+  - "Oh, but don\u2019t go too far to the southwest. There\u2019s something creepy
+    down there."
+  - "Um\u2026 No?"
+  - (Using ancient magics, you take their soul and put it in your pocket.)
+  - "Ooughh\u2026 I feel really weird now."
+  - Like, super unmotivated and low energy.
+  - "I\u2019m gonna go lie down\u2026"
+  - "Thanks for asking, I guess\u2026"
+  - "One, two\u2026 Nope that\u2019s not going to be enough. Can you find some more
+    sticks for me?"
+  - "One, two, three\u2026 Sixteen! Alright, uh, I guess I\u2019ll get those flutes
+    made for you."
+  autoProgressLines: 0000000000000000000000000000000000
+  endDialogueLines: 0001000000000000010000000001010000
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - "Oh, sorry, I was just leaving\u2026"
+    - I am looking for flutes!
+    - Can I borrow your soul?
+    nextDialogueIndices: 010000000200000009000000
+    givesQuest: 000000
+  - dialogueIndex: 3
+    choices:
+    - Can you make me some flutes?
+    - Where should I look?
+    nextDialogueIndices: 0400000007000000
+    givesQuest: 0100
+  - dialogueIndex: 9
+    choices:
+    - Steal their soul
+    - Oh, ok
+    nextDialogueIndices: 0a0000000e000000
+    givesQuest: 0000
+  - dialogueIndex: 15
+    choices:
+    - "Alright, I\u2019ll be back"
+    - Can I borrow your soul?
+    nextDialogueIndices: 0100000009000000
+    givesQuest: 0000
+  - dialogueIndex: 16
+    choices:
+    - "Okay, I\u2019m leaving now "
+    - Can I borrow your soul?
+    nextDialogueIndices: 0100000009000000
+    givesQuest: 0000
+  questInProgressIndex: 15
+  questCompletedIndex: 16
+  quest: {fileID: 11400000, guid: 5d4cbb06781aab24f8a7e83ee4b169a3, type: 2}
+  rewardLines:
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 13
+    amount: 1
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0

@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: Witch Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Wizard
+  npcPortrait: {fileID: 21300000, guid: 04aacddcbaaf3de4395190fef5d1da20, type: 3}
+  dialogueLines:
+  - Would you spare a moment for a mourning witch?
+  - (You dart away.)
+  - "I\u2019m a witch from the northlands, where it\u2019s quite a bit colder than
+    down here, and I don\u2019t know my way around the forest."
+  - "Yes, my magic is strong and it\u2019s gotten me this far, but I\u2019m in a
+    bit of a predicament."
+  - This stone (she points to the stone behind her) is the burial marker of a good
+    friend of mine.
+  - "He was a wizard, Henri of Olgorioth. Maybe you\u2019ve heard of him?"
+  - Regardless, I only just heard of his passing, and I came as quickly as I could.
+  - "The problem is, I lost his favorite flowers on my way here! And my darn scrying
+    spells keep failing\u2026"
+  - If you could find me some kind of special flower to place over the grave, I would
+    be really grateful.
+  - "Henri said he always liked the color pink, if that\u2019s any help."
+  - 'Oh! And one more thing. '
+  - If you would be so kind as to go to his old house north of here, I would appreciate
+    it if you poke through his shelves and drawers for any books he left behind.
+  - Most wizards are buried with their spellbooks, but I know for a fact that Henri
+    always kept duplicates.
+  - (The witch sort of shifts her shawls and robes, maybe a little suspiciously.)
+  - "Oh, no reason, really. Just something I\u2019d like to double check, is all."
+  - Well, while I was looking for where I dropped my flowers, I found a few fancy
+    looking flutes.
+  - I believe they are the namesake of this forest? Perhaps you would like those
+    as recompense.
+  - "Hm, doesn\u2019t look like you have both the flower and his spellbook\u2026
+    Please keep looking for me, would you?"
+  - Perfect, thank you. This flower will do just nicely.
+  - (The witch takes the flower and places it over the grave, adjusting it minutely.)
+  - (Then she quickly begins flipping through the pages of the book.)
+  - (You catch glimpses of odd diagrams and colorful handwriting, but most of it
+    just seems like gibberish.)
+  - (The witch finally lands on a page with a heart and some letters in the center.)
+  - Hah! Just as I suspected, you old rascal!
+  - "Maybe I should\u2019ve visited him after all\u2026"
+  - (She stares off into the distance for a moment.)
+  - Ah, before I forget, here you are then, little lady. Thank you very much for
+    your help!
+  autoProgressLines: 000000000000000000000000000000000000000000000000000000
+  endDialogueLines: 000100000000000000000000000001000100000000000000000001
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - Never!
+    - 'Yea '
+    nextDialogueIndices: 0100000002000000
+    givesQuest: 0001
+  - dialogueIndex: 12
+    choices:
+    - Why the spellbook?
+    - What do I get in return?
+    - You can count on me
+    nextDialogueIndices: 0d0000000f00000001000000
+    givesQuest: 000000
+  - dialogueIndex: 17
+    choices:
+    - Why the spellbook?
+    - What do I get in return?
+    - Whoops
+    nextDialogueIndices: 0d0000000f00000001000000
+    givesQuest: 000000
+  questInProgressIndex: 17
+  questCompletedIndex: 18
+  quest: {fileID: 11400000, guid: 0cf9eef3e1c24eb44a03aa004bc25190, type: 2}
+  rewardLines: []

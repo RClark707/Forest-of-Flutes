@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: Well
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Faune
+  npcPortrait: {fileID: 21300000, guid: ce40bc920645ef246a79e620dc9c58f9, type: 3}
+  dialogueLines:
+  - Hmm, this well has a rope dangling into the darkness.
+  - (You give a whistle and walk away.)
+  - "(Slowly, carefully, you haul on the rope to see what\u2019s at the bottom.)"
+  - Yuck! This thing stinks!
+  - (On the end of the rope is a flute covered in mud and algae.)
+  - "Oh gosh, there\u2019s probably more than just mud mixed into that filth."
+  - "I really, really shouldn\u2019t take this back to my friends."
+  - It would be, like, an actual crime to allow anyone to play this with their mouth.
+  - "Ugh\u2026 I guess it\u2019s better than nothing."
+  - "This flute might be the grossest thing I\u2019ve ever seen, held, or smelled."
+  - (You tuck the flute into your bag, careful not to let its filth touch anything
+    else.)
+  - "Looks like it goes down quite a ways, and there\u2019s a rope for a bucket dangling
+    somewhere near the bottom."
+  - It smells pretty awful though, maybe I should just leave this be.
+  - (You let go of the flute and it sort of shlorps into the mud at the bottom of
+    the well.)
+  autoProgressLines: 0000000000000000000000000000
+  endDialogueLines: 0001000000000000000001000001
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - Pull the rope up
+    - Peer down the well
+    - 'Leave it be '
+    nextDialogueIndices: 020000000b00000001000000
+    givesQuest: 000000
+  - dialogueIndex: 4
+    choices:
+    - Take the flute
+    - Drop the flute down the well
+    nextDialogueIndices: 050000000d000000
+    givesQuest: 0000
+  - dialogueIndex: 5
+    choices:
+    - Take the flute
+    - Drop the flute down the well
+    nextDialogueIndices: 060000000d000000
+    givesQuest: 0000
+  - dialogueIndex: 6
+    choices:
+    - Take the flute
+    - Drop the flute down the well
+    nextDialogueIndices: 070000000d000000
+    givesQuest: 0000
+  - dialogueIndex: 7
+    choices:
+    - Take the flute
+    - Drop the flute down the well
+    nextDialogueIndices: 080000000d000000
+    givesQuest: 0000
+  - dialogueIndex: 12
+    choices:
+    - Pull the rope up
+    - Leave it be
+    nextDialogueIndices: 0200000001000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}
+  rewardLines:
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 15
+    amount: 1
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0

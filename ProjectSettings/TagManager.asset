@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Item
+  - Text
+  - GameStart
+  - SFXSlider
+  - BGMSlider
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - WalkInFront
+  - Collision
+  - Player
+  - WalkBehind
+  - Decoration
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 1697157923
+    locked: 0
+  - name: WalkInFront
+    uniqueID: 1699817973
+    locked: 0
+  - name: Collision
+    uniqueID: 2505496271
+    locked: 0
+  - name: Foreground
+    uniqueID: 2338949367
+    locked: 0
+  - name: Player
+    uniqueID: 90507971
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 382122341
+    locked: 0
+  - name: Decoration
+    uniqueID: 2235964861
+    locked: 0
+  m_RenderingLayers:
+  - Default

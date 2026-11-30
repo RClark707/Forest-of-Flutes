@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: Cherry Blossom
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Blossom
+  npcPortrait: {fileID: 21300000, guid: 8997328830436a949a19770c7f07f626, type: 3}
+  dialogueLines:
+  - (The leaves of the cherry blossom tree rustle gently.)
+  - (A voice, gentle and calm, seeps into your mind.)
+  - Good evening, Faune the satyr. I trust you fare better than I this day?
+  - Wonderful and lovely! It is always a pleasure to speak with one of your kind.
+  - "I wish I was in good health, but alas, I am not\u2026"
+  - The Necromancers of the east woods have come creeping into this land.
+  - One such evildoer has expanded their territory just east of this grove.
+  - Their foul touch has tainted my roots, and soon all the trees here will die.
+  - Including me.
+  - "I\u2019m afraid not. The corruption has spread too far and will eventually run
+    its course."
+  - Even if you could convince the Necromancer to leave, this grove is not long for
+    the world.
+  - The forest spirits and I, we are in agreement on this matter. Good things will
+    always end.
+  - But so will the evil things. Eventually all will return to balance.
+  - This is nothing but the way of nature, Faune the satyr.
+  - All will be reborn in the cycles of life.
+  - This is only one of many endings, and one of many beginnings.
+  - You show wisdom beyond your years, Faune the satyr.
+  - Of course, simply reach up and pluck one from my branches.
+  - (Turning from the talking tree, you contemplate your life choices.)
+  autoProgressLines: 00000000000000000000000000000000000000
+  endDialogueLines: 00000000000000000000000000000000000101
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 2
+    choices:
+    - What ails you?
+    - "I\u2019m well, thanks"
+    nextDialogueIndices: 0400000003000000
+    givesQuest: 0000
+  - dialogueIndex: 8
+    choices:
+    - Can I help?
+    - May I have a cherry blossom?
+    - Hope things get better
+    nextDialogueIndices: 090000001100000012000000
+    givesQuest: 000000
+  - dialogueIndex: 12
+    choices:
+    - "That\u2019s messed up"
+    - That makes sense
+    nextDialogueIndices: 0d00000010000000
+    givesQuest: 0000
+  - dialogueIndex: 15
+    choices:
+    - May I have a cherry blossom?
+    - Bye now
+    nextDialogueIndices: 1100000012000000
+    givesQuest: 0000
+  - dialogueIndex: 16
+    choices:
+    - May I have a cherry blossom?
+    - Bye now
+    nextDialogueIndices: 1100000012000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}
+  rewardLines:
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 0
+    amount: 0
+  - type: 0
+    rewardID: 14
+    amount: 1
+  - type: 0
+    rewardID: 0
+    amount: 0

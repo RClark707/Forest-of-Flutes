@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: Traveler Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Traveler
+  npcPortrait: {fileID: 21300000, guid: 6a3df605a1ac8dd49bf0c9eea1dc1bc3, type: 3}
+  dialogueLines:
+  - Hi there! What can I do for ya?
+  - Awright, so long, Faune!
+  - "Well this here\u2019s the Forest of Flutes! I thought you would\u2019a known
+    that, but oh well."
+  - "Anyways, it\u2019s a nice forest named after all the flutes folks keep finding
+    around here. I think they\u2019re s\u2019posed to grow on the trees or somethin\u2019?"
+  - "I been scrounging around for some flutes myself, and let me tell you, whoowhee
+    (!) there\u2019s a lot of them just lying about here."
+  - "Shucks naw, sorry ma\u2019am, I got none to spare. Gotta git these ones back
+    home for the little uns y\u2019know?"
+  - "I bet you\u2019d find some flutes if you poke in among the trees an\u2019 stuff
+    though."
+  - "I found a bunch of them down south o\u2019 here, but it\u2019s prolly slim pickin\u2019s
+    now. Maybe try up north?"
+  - "Well this here\u2019s a remnant of the old Twilight Highway. We\u2019re walkin\u2019
+    on a relic of the past!"
+  - They say it used to run all the way from Sunmarrow to Cresca Luna, connecting
+    the capitals of the Sun Elves and the Moon Elves.
+  - "Nowadays, this thing\u2019s pretty beat up though\u2026 Mostly just a bunch
+    of cracked pillars an\u2019 stuff."
+  - "I wouldn\u2019t recommend you take the highway too far to the west though. I
+    was hearing some strange noises comin\u2019 from that way."
+  autoProgressLines: 000000000000000000000000
+  endDialogueLines: 000100000000000100000000
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - What are you doing in the forest?
+    - Where does this path go?
+    nextDialogueIndices: 0200000008000000
+    givesQuest: 0000
+  - dialogueIndex: 4
+    choices:
+    - Wanna share some flutes?
+    - Where did you find them?
+    - Where does this path go?
+    - Cool, bye
+    nextDialogueIndices: 05000000070000000800000001000000
+    givesQuest: 00000000
+  - dialogueIndex: 11
+    choices:
+    - What are you doing in the forest?
+    - Cool, bye
+    nextDialogueIndices: 0800000001000000
+    givesQuest: 0000
+  questInProgressIndex: 0
+  questCompletedIndex: 0
+  quest: {fileID: 0}
+  rewardLines: []

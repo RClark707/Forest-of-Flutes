@@ -1,0 +1,118 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: Necromancer Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Necromancer
+  npcPortrait: {fileID: 21300000, guid: 9e7a963becf46dd428d06f31d3497734, type: 3}
+  dialogueLines:
+  - "Shen\u2019ash auruman!"
+  - You are interrupting my ritual. Go away.
+  - "Keshan\u2019alil venascorrai! "
+  - Aluhandi mystriya, monduheili!
+  - "Valikal amanshudar omenskepikor ynisvyndari uheishki\u2019nin!"
+  - "Kon\u2019meptos!"
+  - (A rush of white bones explode from the dirt, slithering around the Necromancer
+    and solidifying into pale armor.)
+  - (The Necromancer breaks a shard of bone off their shoulder and you watch the
+    edges sharpen visibly.)
+  - (An evil red glow illuminates their eyes as they turn towards you.)
+  - "K\u2019vatadan illyssian, moskeituvo feyaria?"
+  - "Yes\u2026 it was\u2026 "
+  - "Such bravery is unexpected from a critter like yourself. Hmm\u2026"
+  - "Would you like to become my apprentice for the day? Say no and I\u2019ll kill
+    you where you stand."
+  - Good choice; now, you have three tasks to complete for me as my apprentice.
+  - The first task is to gather four blue crystals from the caverns in the east.
+  - I will use these crystals to teach you the basics of spellcraft.
+  - The second task is to steal a flower from the cherry blossom tree south of the
+    caverns.
+  - This flower is necessary for a ritual of power that will expand my domain.
+  - The third task is to collect the soul of a laborer, a woodcutter perhaps, and
+    return it to me.
+  - Collecting a soul will prove that you are really worth my time.
+  - "\u2026 And it will let me animate a new skeleton to replace the one I lost last
+    week."
+  - 'I am the evil necromancer. I use wicked magic for malign and utterly selfish
+    purposes. Now get out of my sight. '
+  - My apprentices are all rewarded with a wish after they complete their first day
+    of service. Do your work, and flutes may be arranged upon your return.
+  - It seems I must spell it out for you.
+  - I
+  - A-M
+  - G-O-I-N-G
+  - T-O
+  - K-I-L-L
+  - (Before the Necromancer can finish, your little legs urge you to get the heck
+    out of there.)
+  - We will do many great things, little Faune.
+  - (You dart away, screaming only an appropriate amount.)
+  - Your tasks remain unfinished.
+  - "G\u2019gitash iktyr, your tasks are finished and my rituals may continue!"
+  - 'As a reward for proving yourself to me, I have fabricated two dozen flutes from
+    the bones of the many forest creatures who tried to prevent me from entering
+    this forest. '
+  - Their music will be strongest in the dark of night, when the moon is all but
+    a sliver in the sky.
+  - Enjoy your reward, little Faune. Return here tomorrow for your second day of
+    training.
+  autoProgressLines: 00000000000000000000000000000000000000000000000000000000000000000000000000
+  endDialogueLines: 00000000000000000000000000000000000000000001010000000000000101010000000001
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 0
+    choices:
+    - Uh, come again?
+    - Respond in gibberish
+    - "Sorry, I\u2019m not ready for this"
+    nextDialogueIndices: 01000000010000001f000000
+    givesQuest: 000000
+  - dialogueIndex: 1
+    choices:
+    - Stand still, stay silent
+    - Who are you?
+    - Ok, leaving now
+    nextDialogueIndices: 02000000150000001f000000
+    givesQuest: 000000
+  - dialogueIndex: 9
+    choices:
+    - Hey, that was cool
+    - "I\u2019m looking for flutes\u2026"
+    - Run away screaming
+    nextDialogueIndices: 0a000000170000001f000000
+    givesQuest: 000000
+  - dialogueIndex: 12
+    choices:
+    - Yes
+    nextDialogueIndices: 0d000000
+    givesQuest: 01
+  - dialogueIndex: 20
+    choices:
+    - Yay! Necromancy!
+    - Who are you?
+    - "I\u2019m looking for flutes\u2026"
+    nextDialogueIndices: 1e0000001500000016000000
+    givesQuest: 000000
+  - dialogueIndex: 32
+    choices:
+    - What are my tasks?
+    - Who are you?
+    - "I\u2019m looking for flutes..."
+    nextDialogueIndices: 0e0000001500000016000000
+    givesQuest: 000000
+  questInProgressIndex: 32
+  questCompletedIndex: 33
+  quest: {fileID: 11400000, guid: 9fd23006614596a469ff8a64b94744f8, type: 2}
+  rewardLines: []

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: RitualStones
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Faune
+  npcPortrait: {fileID: 21300000, guid: ce40bc920645ef246a79e620dc9c58f9, type: 3}
+  dialogueLines:
+  - Wow, this place reminds me of the druid stones back home.
+  - "Maybe it\u2019s the site of an ancient ritual?"
+  - (You nod to the stones and walk away.)
+  - "Is anyone still here? I\u2019m a friend, I hope."
+  - (You feel a tug on your senses; a formless presence all around you.)
+  - "(Something is really here, and they\u2019re listening to you.)"
+  - (You sing of flutes, dancing, and great revelry, your voice carrying low and
+    far into the trees.)
+  - (A small squirrel darts across the grass, brushing past your ankles before disappearing
+    down a burrowed hole.)
+  - (The wind swirls through your hair, whispering in your ears.)
+  - "\u201CThe scrolls of nature. Bring them here. Receive our bounty.\u201D"
+  - (A flower sprouts, blooms, and dies at your feet. The presence disappears.)
+  - '(A shadow moves overhead: an eagle swooping low. It snatches a mouse from the
+    underbrush, then soars away.)'
+  - (The grass remains still as a chill wind rushes through the trees.)
+  - (Whatever evil has entered this wood, these spirits are powerless or unwilling
+    to oppose it.)
+  - "I guess I don\u2019t have all the scrolls yet."
+  - "I\u2019ve returned with the scrolls of nature! "
+  - Please, accept my offerings and help me recover the flutes of this wood.
+  - (The wind surges through the trees, carrying flower petals and quite a bit of
+    pollen. The top of the sun flashes brightly on the horizon, before all grows
+    still again.)
+  - Uhm, was that supposed to be a thank you?
+  - Ah!
+  - '(An explosion of dirt and wood catches you off guard. Before you, a cornucopia
+    filled to the brim with pan flutes has emerged from the center of the ritual
+    stones.) '
+  - Oh! Well thank you forest spirits!
+  autoProgressLines: 00000000000000000000000000000000000000000000
+  endDialogueLines: 00000100000000000001010000010100000000000001
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 1
+    choices:
+    - 'Call for a forest spirit '
+    - Sing a satyr song
+    - Walk away
+    nextDialogueIndices: 030000000600000002000000
+    givesQuest: 000100
+  - dialogueIndex: 5
+    choices:
+    - I need some flutes
+    - I want to restore the road
+    - There is evil in this wood
+    nextDialogueIndices: 080000000a0000000b000000
+    givesQuest: 010000
+  questInProgressIndex: 14
+  questCompletedIndex: 15
+  quest: {fileID: 11400000, guid: 2c9ec366503decc4793431521558d4df, type: 2}
+  rewardLines: []

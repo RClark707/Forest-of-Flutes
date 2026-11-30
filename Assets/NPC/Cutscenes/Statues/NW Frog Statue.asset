@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 752c46451c3d7a441931d3fbae37479b, type: 3}
+  m_Name: NW Frog Statue
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Frog Statue
+  npcPortrait: {fileID: 21300000, guid: a1b9f6835fe9c1c44b22d6cdf0ddc21e, type: 3}
+  dialogueLines:
+  - (This frog-like statue is cracked and missing part of one chubby cheek. Its stone
+    eyes flare blue when you approach.)
+  - (A crunchy voice, like gravel on gravel, echoes from the depths of its chest.)
+  - You! You there! Yes, you, the one with the legs and the arms!
+  - "Don\u2019t act like you can\u2019t hear me! There\u2019s no one else around
+    to even be confused with. What, do you think I\u2019m talking to the squirrels
+    or the beetles in my-"
+  - Anyway! I need the help of an able-bodied, non-stone, moderately heroic individual.
+    Do you satisfy the requirements?
+  - Good, you looked the sort. Now, go fetch me some crystals from the caves down
+    south of here. I need them or else these cracks are gonna get a LOT worse.
+  - "And trust me, you DON\u2019T want to be here when they do."
+  - "Don\u2019t you get smart with me, you pinecone-brained furball! You know I was
+    REVERED by kings and queens, and of course they didn\u2019t have the gall that
+    you just showed."
+  - "Now go on, git, and don\u2019t come back until you find me a cluster of multicolored
+    crystals."
+  - (As you leave, the statue is still grumbling.) I almost HOPE these cracks do
+    worsen up just to show that LESS-THAN-A-CHIPMUNK a thing or too.
+  - Wrong answer! Try again!
+  - "Yes, you! Weren\u2019t you listening to my description?"
+  - Now, I need the help of an able-bodied, non-stone, moderately heroic individual.
+    Do you satisfy the requirements?
+  - "I\u2019m still waiting on those Nature-blazing crystals! What are you doing,
+    looking under rocks or something?"
+  - "FINALLY some good help shows up. Before you think I\u2019m ungrateful, here,
+    take this scroll. It\u2019s supposed to be imbued with magic but no one ever
+    told me what kind."
+  autoProgressLines: 000000000000000000000000000000
+  endDialogueLines: 000000000000010000010000000101
+  autoProgressDelay: 0.5
+  typingSpeed: 0.05
+  voiceSound: {fileID: 0}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 2
+    choices:
+    - Who, me?
+    - Act oblivious
+    nextDialogueIndices: 0b00000003000000
+    givesQuest: 0000
+  - dialogueIndex: 4
+    choices:
+    - 'Yes '
+    - 'No '
+    - "I\u2019m overqualified"
+    nextDialogueIndices: 050000000a00000007000000
+    givesQuest: 010001
+  - dialogueIndex: 10
+    choices:
+    - Ugh, fine
+    - Still no
+    - "I\u2019m overqualified"
+    nextDialogueIndices: 050000000a00000007000000
+    givesQuest: 010001
+  - dialogueIndex: 12
+    choices:
+    - 'Yes '
+    - 'No '
+    - "I\u2019m overqualified"
+    nextDialogueIndices: 050000000a00000007000000
+    givesQuest: 010001
+  questInProgressIndex: 13
+  questCompletedIndex: 14
+  quest: {fileID: 11400000, guid: 370fc026aa3c2494d8a8034a2e362ddf, type: 2}
+  rewardLines: []
